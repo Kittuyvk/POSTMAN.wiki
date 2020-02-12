@@ -1,2 +1,1 @@
-Welcome to the POSTMAN wiki!
-https://tineye.com/images/widgets/mona.jpg
+C:/1OFFICE/Postman/Postman-Import.png
